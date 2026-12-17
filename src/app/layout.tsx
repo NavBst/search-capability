@@ -36,7 +36,7 @@ export default function RootLayout({
   const gtmId = process.env.NEXT_PUBLIC_GTM_ID;
 
   return (
-    <html lang="en" className={`${plusJakarta.variable} ${jetbrainsMono.variable}`}>
+    <html lang="en" className={`${plusJakarta.variable} ${jetbrainsMono.variable}`} data-scroll-behavior="smooth" >
       <body className="min-h-screen flex flex-col bg-[#FAFAFA] text-neutral-900">
         {gtmId ? <GoogleTagManager gtmId={gtmId} /> : null}
         <SiteHeader />

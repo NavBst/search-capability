@@ -1,0 +1,12 @@
+{
+  "[project]/src/components/search/search-dialog.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/src/components/search/search-dialog.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules_tailwind-merge_dist_bundle-mjs_mjs_0q79z23r57r2s._.js",
+      "static/chunks/node_modules_motion-dom_dist_es_18kc9pk64jhra._.js",
+      "static/chunks/node_modules_framer-motion_dist_es_1xyy6lvy5rebd._.js",
+      "static/chunks/node_modules_1esbzcgmz03op._.js",
+      "static/chunks/src_0o222xlg8-2xq._.js"
+    ]
+  }
+}

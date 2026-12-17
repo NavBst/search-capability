@@ -1,0 +1,6 @@
+{
+  "name": "Brightlane Labs",
+  "description": "Brightlane Labs — Product engineering, AI automation, and technical SEO consultancy with client-side global search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

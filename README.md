@@ -2,6 +2,8 @@
 
 Demo company website for **Brightlane Labs** built with Next.js (App Router), TypeScript, Tailwind CSS, and a client-side global search engine (`Ctrl+K` / `Cmd+K`).
 
+Live demo: [search-capability.vercel.app](https://search-capability.vercel.app/)
+
 ## Architecture Overview
 
 - **Single Content Source**: All 20 static routes render from `src/content/pages.ts`.

@@ -1,0 +1,34 @@
+{
+  "categoryByPrefix": {
+    "services": "service",
+    "products": "product",
+    "case-studies": "case-study",
+    "program": "program",
+    "blog": "blog",
+    "about": "company",
+    "contact": "company"
+  },
+  "excludeRoutes": ["/_not-found", "/404"],
+  "pages": {
+    "/services/saas-web-apps": {
+      "keywords": ["web application", "custom software", "portal", "b2b saas"],
+      "featured": true
+    },
+    "/services/ai-automation": {
+      "keywords": ["llm", "triage", "support automation", "workflow"],
+      "featured": true
+    },
+    "/services/technical-seo": {
+      "keywords": ["site speed", "web vitals", "search console"],
+      "featured": false
+    },
+    "/program": {
+      "keywords": ["fellowship", "bootcamp", "junior developer", "paid internship"],
+      "featured": true
+    },
+    "/case-studies/logistics-dashboard": {
+      "keywords": ["reverse proxy", "postgresql", "freight"],
+      "featured": true
+    }
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "web-app",
+    "phrases": ["web app", "webapp", "web application", "build a website", "saas app"],
+    "expand": ["saas", "custom software", "nextjs", "typescript"],
+    "pin": ["/services/saas-web-apps", "/services"]
+  },
+  {
+    "id": "ai-automation",
+    "phrases": ["automation", "ai agent", "ai agents", "chatbot", "workflow automation"],
+    "expand": ["ai", "triage", "retail chatbot", "review assistant"],
+    "pin": ["/services/ai-automation", "/case-studies/retail-chatbot"]
+  },
+  {
+    "id": "seo",
+    "phrases": ["seo", "google ranking", "traffic", "core web vitals", "search ranking"],
+    "expand": ["technical seo", "indexing", "schema", "organic"],
+    "pin": ["/services/technical-seo", "/blog/seo-basics-for-startups"]
+  },
+  {
+    "id": "mobile-app",
+    "phrases": ["mobile app", "ios app", "android app", "react native"],
+    "expand": ["mobile", "cross platform", "offline sync"],
+    "pin": ["/services/mobile-apps"]
+  },
+  {
+    "id": "internship",
+    "phrases": ["intern", "internship", "job", "career", "learn to code", "fellowship"],
+    "expand": ["program", "mentorship", "apprenticeship"],
+    "pin": ["/program"]
+  },
+  {
+    "id": "analytics",
+    "phrases": ["analytics", "dashboard", "reporting", "kpi", "metrics"],
+    "expand": ["analytics hub", "logistics dashboard", "telemetry"],
+    "pin": ["/products/analytics-hub", "/case-studies/logistics-dashboard"]
+  },
+  {
+    "id": "property-software",
+    "phrases": ["property", "real estate", "lease", "tenant", "maintenance"],
+    "expand": ["property manager", "owner statements"],
+    "pin": ["/products/property-manager"]
+  },
+  {
+    "id": "contact-sales",
+    "phrases": ["contact", "quote", "pricing", "talk to sales", "hire"],
+    "expand": ["scoping call", "estimate", "inquiry"],
+    "pin": ["/contact"]
+  }
+]
